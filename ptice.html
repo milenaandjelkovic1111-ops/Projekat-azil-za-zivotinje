@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Птице</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style/index.css" rel="stylesheet">
+    <link href="style/animal.css" rel="stylesheet">
+    <script src="scripts/load.js" defer></script>
+    <script src="scripts/index.js" defer></script>
+</head>
+<body>
+  <header class="d-flex justify-content-between align-items-center" id="heder"></header>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary" id="navigacija"></nav>
+  <main class="container py-5">
+    <label for="sortCriteria" class="form-label">Сортирај по:</label>
+        <select id="sortCriteria" class="custom-select mb-3" aria-label="Сортирај по">
+            <option disabled selected>Изабери</option>
+            <option value="weight">Тежини</option>
+            <option value="lifespan">Животном веку</option>
+        </select>
+        <p style="font-size: 15px;"><i>*Сортира се по најмањој могућој највећој тежини. Сортира се по најдужем животном веку. Подаци нису у потпуности тачни ради примера.</i></p>
+        <br>
+    <label for="searchInput" class="form-label">Претражи по називу:</label>
+    <input type="text" id="searchInput" class="form-control mb-3" placeholder="Унесите назив животиње..."> 
+    <section id="animalContainer">
+        <section class="animal description mb-5" data-weight="4" data-lifespan="30">
+            <h2>Фламинго</h2>
+            <p><strong>Опис изгледа:</strong> Фламинга су препознатљива по свом витком телу, дугачким ногама и карактеристичној розе боји перја, која варира од светлорозе до јарко розе. 
+              </br>&nbsp; &nbsp; &nbsp;
+              Њихов закривљени кљун прилагођен је филтрирању хране из воде. 
+              Познати су по томе што често стоје на једној нози.
+            </p>
+            <p><strong>Тежина:</strong> 2-4kg | <strong>Животни век:</strong> 20-30 година</p>
+            <div class="gallery-container container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div id="pudlicaSlike" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="images/flamingo1.jpg" class="d-block w-100" alt="Crni Labrador stoji na travi">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="images/flamingo2.jpg" class="d-block w-100" alt="Žuti Labrador leži na podu">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="images/flamingo3.jpeg" class="d-block w-100" alt="Labrador igra sa loptom u parku">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#pudlicaSlike" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#pudlicaSlike" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div id="pudlicaVideo" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="ratio ratio-16x9">
+                                        <iframe src="https://www.youtube.com/embed/fI2K6a_yONI?si=aXkT8SPrEVIkDZ7v" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="ratio ratio-16x9">
+                                        <iframe src="https://www.youtube.com/embed/ZyrQwNtGK-E" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#pudlicaVideo" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#pudlicaVideo" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>    
+        </section>
+        <section class="animal description mb-5" data-weight="3" data-lifespan="70">
+            <h2>Сова ушара</h2>
+            <p><strong>Опис изгледа:</strong> Сова Ушара је велика грабљивица са упечатљивим "ушима" од перја и наранџастим или жутим очима. 
+              </br>&nbsp; &nbsp; &nbsp;
+              Њено перје је смеђе са шарама које јој помажу да се стопи са околином. 
+              Имају снажне канџе и кљун прилагођен хватању плена.
+            </p>
+            <p><strong>Тежина:</strong> 1-3kg | <strong>Животни век:</strong> 15-70 година</p>
+            <div class="gallery-container container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div id="samojedSlike" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="images/sova1.jpg" class="d-block w-100" alt="Crni Labrador stoji na travi">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="images/sova2.jpg" class="d-block w-100" alt="Žuti Labrador leži na podu">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="images/sova3.png" class="d-block w-100" alt="Labrador igra sa loptom u parku">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#samojedSlike" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#samojedSlike" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div id="samojedVideo" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="ratio ratio-16x9">
+                                        <iframe src="https://www.youtube.com/embed/0G1PHynnN7Y" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="ratio ratio-16x9">
+                                        <iframe src="https://www.youtube.com/embed/ZyrQwNtGK-E" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#samojedVideo" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#samojedVideo" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>    
+        </section>
+        <section class="animal description mb-5" data-weight="1.5" data-lifespan="60">
+            <h2>Папагај Ара</h2>
+            <p><strong>Опис изгледа:</strong> Папагаји Аре су велике, шарене птице са дугачким репом и снажним кљуном. 
+              </br>&nbsp; &nbsp; &nbsp;
+              Њихово перје је обично јарких боја, као што су црвена, плава, жута и зелена. 
+              Имају упечатљиве црно-беле шаре око очију које их чине препознатљивим.
+            </p>
+            <p><strong>Тежина:</strong> 900-1500g | <strong>Животни век:</strong> 50-60 година</p>
+            <div class="gallery-container container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div id="labradorSlike" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="images/papagaj1.jpg" class="d-block w-100" alt="Crni Labrador stoji na travi">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="images/papagaj2.png" class="d-block w-100" alt="Žuti Labrador leži na podu">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="images/papagaj3.jpeg" class="d-block w-100" alt="Labrador igra sa loptom u parku">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#labradorSlike" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#labradorSlike" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div id="labradorVideo" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="ratio ratio-16x9">
+                                        <iframe src="https://www.youtube.com/embed/0G1PHynnN7Y" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="ratio ratio-16x9">
+                                        <iframe src="https://www.youtube.com/embed/ZyrQwNtGK-E" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#labradorVideo" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#labradorVideo" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>            
+        </section>
+    </section>
+  </main>
+  <footer id="futer"></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="scripts/sortiranje.js"></script>
+</body>
+</html>

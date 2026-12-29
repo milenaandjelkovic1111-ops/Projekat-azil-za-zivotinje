@@ -1,0 +1,58 @@
+.login-form-registracija {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login-form-registracija h2 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.login-form-registracija form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-form-registracija input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    background-color: #fff;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: border-color 0.3s ease;
+}
+
+.login-form-registracija input:focus {
+    border-color: #0056b3;
+    outline: none;
+}
+
+.login-form-registracija button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: #28a745;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-form-registracija button:hover {
+    background-color: #218838;
+}
+
+.login-form-registracija button:active {
+    background-color: #1e7e34;
+}

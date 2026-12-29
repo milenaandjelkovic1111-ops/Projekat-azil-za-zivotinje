@@ -1,0 +1,36 @@
+.how-to-donate {
+    background-color: #f7f9fc;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e3e6ea;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 0px !important; 
+}
+
+.how-to-donate h5 {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #0056b3;
+    margin-bottom: 10px;
+}
+
+.how-to-donate p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.how-to-donate .col-md-6 {
+    padding: 15px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.how-to-donate .col-md-6:hover {
+    background-color: #e9f5ff;
+    border-radius: 8px;
+    transform: translateY(-3px); 
+}
+
+.how-to-donate b {
+    color: #28a745;
+}
